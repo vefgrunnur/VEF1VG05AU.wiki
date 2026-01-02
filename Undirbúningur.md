@@ -1,4 +1,4 @@
-1. Byrjum á að hlaða inn forritinu [Visual Studio Code](https://code.visualstudio.com/) og setjum það inn (_install_) í tölvuna okkar
+1. Byrjum á að hlaða inn forritinu [Visual Studio Code](https://code.visualstudio.com/) (VSC) og setjum það inn (_install_) í tölvuna okkar
 2. Búðu til möppu fyrir verkefni áfangans í tölvunni þinni
 3. Í VSC, opnaðu möppuna, veljið `Valslá - File - Open Folder ` 
 4. Síðan er hægt að byrja á 1. verkefni áfangans
