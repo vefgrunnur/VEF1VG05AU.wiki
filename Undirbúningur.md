@@ -3,7 +3,9 @@
    > Ekki nota íslenska stafi eða bil í möppu- og skráarheitum
 3. Í VSC, opnaðu möppuna, veljið `Valslá - File - Open Folder ` 
    ![open folder](vsc-openfolder.jpg)
-4. Síðan er hægt að byrja á [1. verkefni](https://github.com/vefgrunnur/VEF1VG05AU/tree/main/Verkefni-1) áfangans
+   > Öll verkefni áfangans eiga að vera í þessari möppu. 
+4. Búðu til möppu fyrir fyrsta verkefnið [verkefni-1]
+5. Nú er hægt að byrja á [verkefni 1.](https://github.com/vefgrunnur/VEF1VG05AU/tree/main/Verkefni-1) áfangans
 
 
 <!-- Í Windows PC hlöðum við inn skipanalínuforritinu [GIT BASH](https://git-scm.com/) og setjum það í tölvuna, munið að velja **[_Visual Studio Code as default editor_](https://vefgrunnur.github.io/verkefnaskil/git_innsetning.html)**
