@@ -1,5 +1,6 @@
 1. Byrjum á að hlaða inn forritinu [Visual Studio Code](https://code.visualstudio.com/) (VSC) og setjum það inn (_install_) í tölvuna okkar
-2. Búðu til möppu fyrir verkefni áfangans í tölvunni þinni td. C:desktop\Vefgrunnur\verkefni-1 (_Ekki nota íslenska stafi eða bil í möppu- og skráarheitum_)
+2. Búðu til möppu fyrir verkefni áfangans í tölvunni þinni td. C:desktop\Vefgrunnur\verkefni-1 
+   > Ekki nota íslenska stafi eða bil í möppu- og skráarheitum
 3. Í VSC, opnaðu möppuna, veljið `Valslá - File - Open Folder ` 
 4. Síðan er hægt að byrja á [1. verkefni](https://github.com/vefgrunnur/VEF1VG05AU/tree/main/Verkefni-1) áfangans
 
