@@ -1,1 +1,1 @@
-&copy; 2025 Tölvubraut Tækniskólans
+&copy; 2026 Tölvubraut Tækniskólans
