@@ -2,6 +2,7 @@
 2. Búðu til möppu fyrir verkefni áfangans í tölvunni þinni td. C:desktop\vefgrunnur\
    > Ekki nota íslenska stafi eða bil í möppu- og skráarheitum
 3. Í VSC, opnaðu möppuna, veljið `Valslá - File - Open Folder ` 
+   ![open folder](vsc-openfolder.jpg)
 4. Síðan er hægt að byrja á [1. verkefni](https://github.com/vefgrunnur/VEF1VG05AU/tree/main/Verkefni-1) áfangans
 
 
