@@ -1,7 +1,7 @@
 1. Byrjum á að hlaða inn forritinu [Visual Studio Code](https://code.visualstudio.com/) (VSC) og setjum það inn (_install_) í tölvuna okkar
-2. Búðu til möppu fyrir verkefni áfangans í tölvunni þinni
+2. Búðu til möppu fyrir verkefni áfangans í tölvunni þinni td. C:desktop\Vefgrunnur\verkefni-1 (_Ekki nota íslenska stafi eða bil í möppu- og skráarheitum_)
 3. Í VSC, opnaðu möppuna, veljið `Valslá - File - Open Folder ` 
-4. Síðan er hægt að byrja á 1. verkefni áfangans
+4. Síðan er hægt að byrja á [1. verkefni](https://github.com/vefgrunnur/VEF1VG05AU/tree/main/Verkefni-1) áfangans
 
 
 <!-- Í Windows PC hlöðum við inn skipanalínuforritinu [GIT BASH](https://git-scm.com/) og setjum það í tölvuna, munið að velja **[_Visual Studio Code as default editor_](https://vefgrunnur.github.io/verkefnaskil/git_innsetning.html)**
